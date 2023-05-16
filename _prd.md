@@ -1,0 +1,1 @@
+![https://static.lifeplus-tribes.com/logo/app_logo.jpg](https://static.lifeplus-tribes.com/logo/app_logo.jpg)
